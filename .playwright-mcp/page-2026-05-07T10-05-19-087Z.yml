@@ -1,0 +1,7 @@
+- main [ref=e2]:
+  - heading "Todo" [level=1] [ref=e3]
+  - generic [ref=e4]:
+    - textbox "Add a task…" [ref=e5]
+    - button "Add" [ref=e6] [cursor=pointer]
+  - list [ref=e7]:
+    - listitem [ref=e8]: No tasks yet. Add one above.
